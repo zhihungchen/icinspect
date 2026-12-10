@@ -1,0 +1,9 @@
+# Packaging and analysis (the notebook runs on Colab, where these are preinstalled)
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+opencv-python
+torch
+torchvision

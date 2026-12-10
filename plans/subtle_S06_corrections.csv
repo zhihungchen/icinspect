@@ -1,0 +1,3 @@
+﻿stem,defect_type,detail,physical_chip,planned,recorded_at
+IC-615_000_r1,bend_in,pin 4 bent inward (toward the body / opposite row),015,bend_small: pin 3 pushed toward pin 4 ~0.2 mm,2026-12-06 02:04
+IC-654_000_r1,bend_in,pin 5 bent inward (toward the body / opposite row),054,bend_small: pin 3 pushed toward pin 4 ~0.2 mm,2026-12-06 02:04

@@ -1,0 +1,12 @@
+# capture data and analysis packages stay out of the repo
+captures/
+package/
+*.dng
+*.npz
+S06_local/
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# OS
+.DS_Store

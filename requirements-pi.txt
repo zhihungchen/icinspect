@@ -1,0 +1,4 @@
+# Raspberry Pi capture side (picamera2 comes with Raspberry Pi OS: sudo apt install python3-picamera2)
+numpy
+opencv-python
+pyserial

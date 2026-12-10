@@ -1,0 +1,13 @@
+chip,orient,rep,group,defect_type,level,physical_chip,instruction
+IC-400,000,1,sentinel,,,400,"Sentinel IC-400, notch up. Start of block B_subtle."
+IC-547,000,1,defect,tilt,2,047,Chip 047: 2 layers of clear tape under the tips of pins 1–4 (left row). Place and capture.
+IC-516,000,1,defect,tilt,2,016,Chip 016: 2 layers of clear tape under pins 1 and 8 (notch end). Place and capture.
+IC-722,000,1,defect,gloss_nailpolish,1,022,"Chip 022: small drop of clear nail polish (~1 mm) on the blank body, let it dry. Place and capture."
+IC-718,000,1,defect,gloss_marker,1,018,Chip 018: black marker dot ~1 mm on the blank body. Place and capture.
+IC-711,000,1,defect,gloss_marker,1,011,Chip 011: black marker dot ~1 mm on the blank body. Place and capture.
+IC-825,000,1,defect,red_dot,1,025,Chip 025: red pen dot ~1 mm on the body. Place and capture.
+IC-912,000,1,defect,fine_scratch,1,012,Chip 012: one light needle stroke ~2 mm on the body. Place and capture.
+IC-956,000,1,defect,fine_scratch,1,056,Chip 056: one light needle stroke ~2 mm on the body. Place and capture.
+IC-615,000,1,defect,bend_small,1,015,Chip 015: push pin 3 toward pin 4 by ~0.2 mm. Place and capture.
+IC-654,000,1,defect,bend_small,1,054,Chip 054: push pin 3 toward pin 4 by ~0.2 mm. Place and capture.
+IC-400,000,1,sentinel,,,400,"Sentinel IC-400, notch up. End of block."
